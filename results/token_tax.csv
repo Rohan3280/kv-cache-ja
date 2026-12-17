@@ -1,0 +1,7 @@
+model,repo,vocab_size,en_chars_per_token,ja_chars_per_token,token_tax_ja_over_en,longbench_ja_chars_per_token,kv_kib_per_token_bf16,kv_kib_per_1k_ja_chars,kv_mib_per_100k_ja_chars,kv_kib_per_1k_en_chars,note
+LLM-jp-4 8B (tokenizer v4),llm-jp/llm-jp-4-8b-instruct,196608,4.599,2.224,0.932,1.82,128.0,70316.4,6866.8,27831.7,
+LLM-jp-4 32B-A3B (tokenizer v4),llm-jp/llm-jp-4-32b-a3b-thinking,196608,4.599,2.224,0.932,1.82,64.0,35158.2,3433.4,13915.8,
+LLM-jp-3 1.8B (tokenizer v3),llm-jp/llm-jp-3-1.8b,99574,4.429,2.042,0.978,1.876,192.0,102371.9,9997.3,43351.9,
+Qwen3-1.7B,Qwen/Qwen3-1.7B,151669,4.669,1.454,1.447,1.346,112.0,83209.1,8125.9,23986.0,
+Llama-3.1-Swallow-8B (Llama-3 tokenizer),tokyotech-llm/Llama-3.1-Swallow-8B-Instruct-v0.5,128256,4.742,1.405,1.521,1.43,128.0,89515.2,8741.7,26990.5,
+gpt-oss-20b,openai/gpt-oss-20b,200019,4.777,1.27,1.695,1.359,24.0,17661.8,1724.8,5024.4,12/24 layers full attention
